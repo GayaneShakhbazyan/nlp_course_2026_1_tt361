@@ -1,0 +1,8 @@
+# tested with Python 3.10
+gensim==4.3.3
+numpy==1.26.4
+scipy==1.13.1
+numba==0.60.0
+nltk
+pytest
+# optional: glove_python_binary (Linux/Windows, Python <= 3.8) is used automatically if installed
